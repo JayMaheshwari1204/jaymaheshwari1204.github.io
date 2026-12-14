@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jay Maheshwari | Software Developer</title>
+  <meta name="description" content="Explore software projects by Jay Maheshwari, an Electrical Engineering student at MANIT Bhopal building backend systems and real-time apps with C++, Node.js, and React.">
+  <meta property="og:title" content="Jay Maheshwari | Software Developer">
+  <meta property="og:description" content="Explore six software projects, from a C++ cache engine to a Python data pipeline. Try the interactive demos and view the source code.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#101011">
+  <script src="theme.js"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/space-grotesk.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/Inter400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.2"/><path d="m3.3 6.5 7.48 5.58c.71.53 1.73.53 2.44 0L20.7 6.5"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M13.4 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8.6z"/><path d="M13.4 2.5v6.1h6.1M8.5 12.5h7M8.5 16h5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.34 23.3c.58.1.79-.25.79-.56l-.01-2.16c-3.24.7-3.93-1.38-3.93-1.38-.53-1.35-1.29-1.71-1.29-1.71-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.74 1.27 3.41.97.1-.75.4-1.27.74-1.56-2.59-.29-5.3-1.29-5.3-5.75 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.47.11-3.08 0 0 .98-.31 3.2 1.2a11.26 11.26 0 0 1 5.83 0c2.22-1.51 3.2-1.2 3.2-1.2.63 1.61.23 2.79.11 3.08.74.82 1.2 1.86 1.2 3.13 0 4.47-2.72 5.46-5.31 5.75.42.36.79 1.07.79 2.15l-.01 3.2c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.05 1.2h17.9a1.84 1.84 0 0 1 1.84 1.84v17.92a1.84 1.84 0 0 1-1.84 1.84H3.05a1.84 1.84 0 0 1-1.84-1.84V3.04A1.84 1.84 0 0 1 3.05 1.2zm3.45 3.1a1.91 1.91 0 1 0 0 3.82 1.91 1.91 0 0 0 0-3.82zM4.81 9.4v10h3.35v-10zm5.37 0v10h3.33v-5.58c0-1.14.56-2.05 1.77-2.05 1.34 0 1.62 1.03 1.62 2.25v5.38h3.34v-5.94c0-2.97-1.51-4.33-3.78-4.33-1.77 0-2.65.95-2.99 1.59V9.4z"/></symbol>
+    <symbol id="leetcode" viewBox="0 0 24 24"><g stroke-width="2.65"><path d="m15.7 2-10.6 10.55a3.93 3.93 0 0 0 0 5.55l2.57 2.5a4.85 4.85 0 0 0 6.82 0l2.27-2.18m.05-8.4-2.27-2.13a5 5 0 0 0-7.02.06"/><path d="M11 14.22h10.2"/></g></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16m-8-8h16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12.5" height="12.5" rx="2.5"/><path d="M5.5 15.5a2.5 2.5 0 0 1-2.5-2.5V5.5A2.5 2.5 0 0 1 5.5 3H13a2.5 2.5 0 0 1 2.5 2.5"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m6.5 7-5 5 5 5m11-10 5 5-5 5M14.3 3 9.7 21"/></symbol>
+    <symbol id="browser" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.3"/><path d="M2 9h20M6 6.5h.1m3 0h.1"/></symbol>
+    <symbol id="server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.1M6 17.5h.1"/></symbol>
+    <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.5" ry="3.5"/><path d="M3.5 5.5v13c0 4.7 17 4.7 17 0v-13M3.5 12c0 4.7 17 4.7 17 0"/></symbol>
+    <symbol id="tools" viewBox="0 0 24 24"><path d="M3 6.5 12 2l9 4.5-9 4.6zM3 12l9 4.5 9-4.5M3 17.5l9 4.5 9-4.5"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 12-8 12s-8-6.4-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7" stroke-width="2.4"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M7 5h14M7 12h14M7 19h14M3 5h.2M3 12h.2M3 19h.2" stroke-width="2.1"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6.5 4 13 8-13 8z" fill="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3m-14 5a28 28 0 0 0 20 0M12 12v3"/></symbol>
+    <symbol id="spark" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M16 0h4v8h4v4h4v4h8v4h-8v4h-4v4h-4v8h-4v-8h-4v-4H8v-4H0v-4h8v-4h4V8h4z"/></symbol>
+    <symbol id="ghost" viewBox="0 0 36 36"><path fill="currentColor" d="M10 4h16v4h4v4h4v20h-4v-4h-4v4h-6v-4h-4v4h-6v-4H6v4H2V12h4V8h4z"/><path fill="var(--surface)" d="M10 14h4v7h-4zm12 0h4v7h-4z"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Jay Maheshwari home"><img src="assets/mark.svg" alt="" width="36" height="36">jay<span>.dev</span></a>
+      <nav id="primary" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" id="mode" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path d="M20.94 13.05A9.1 9.1 0 0 1 10.95 3.06 9.04 9.04 0 1 0 20.94 13.05Z"/></svg>
+        <svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.25"/><path d="M12 1.4v2.34M12 20.26v2.34M1.4 12h2.34M20.26 12h2.34M4.5 4.5l1.62 1.62M17.88 17.88l1.62 1.62M19.5 4.5l-1.62 1.62M6.12 17.88 4.5 19.5"/></svg>
+      </button>
+      <a class="button outline resume" href="Jay-Maheshwari-Resume.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#paper"/></svg>Resume</a>
+      <button type="button" class="menu" aria-controls="primary" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section id="home" aria-labelledby="intro">
+      <div class="wrap hero">
+        <div class="intro">
+          <div class="topline"><p class="status">Available for work</p><span class="place"><svg class="icon"><use href="#location"/></svg>Bhopal, India</span></div>
+          <h1 id="intro">Jay<br>Maheshwari<span aria-hidden="true">.</span></h1>
+          <p class="role"><svg class="icon"><use href="#terminal"/></svg>Software Developer<span aria-hidden="true"></span></p>
+          <p class="lead">I build backend systems and real-time web apps with C++, Node.js, and React.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects"><svg class="icon"><use href="#grid"/></svg>View projects</a>
+            <a class="button outline" href="#contact"><svg class="icon"><use href="#mail"/></svg>Get in touch</a>
+            <div class="profiles">
+              <a href="https://github.com/JayMaheshwari1204" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#github"/></svg></a>
+              <a href="https://www.linkedin.com/in/jay-maheshwari-225209317/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#linkedin"/></svg></a>
+              <a href="https://leetcode.com/u/jay_maheshwari_04/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><svg class="icon"><use href="#leetcode"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="atelier">
+          <div class="grid-paper"></div>
+          <svg class="star st1" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="star st2" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="star st3" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="star st4" aria-hidden="true"><use href="#spark"/></svg>
+          <div class="floor"></div>
+          <button type="button" id="computer" aria-label="Open Jay’s interactive terminal" aria-haspopup="dialog" aria-keyshortcuts="/">
+            <span class="computer-art">
+              <img src="assets/terminal.webp" width="1360" height="1190" fetchpriority="high" alt="">
+              <svg class="tube" viewBox="0 0 1000 875" aria-hidden="true">
+                <defs>
+                  <radialGradient id="phosphor"><stop stop-color="#ff721e" stop-opacity=".19"/><stop offset="1" stop-color="#ff7929" stop-opacity="0"/></radialGradient>
+                  <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="1.8" fill="#130908" opacity=".23"/></pattern>
+                </defs>
+                <g transform="matrix(1 .16375 0 1 299.51 201.61)">
+                  <rect x="-7" y="-4" width="366" height="273" rx="32" fill="url(#phosphor)"/>
+                  <g class="phosphor">
+                    <g class="expression" fill="#ff994b">
+                      <g class="eye-pair"><path d="M107 61h32v64h-32z"/><path d="M214 61h32v64h-32z"/></g>
+                      <path class="grin" d="M81 149h22v20h22v15h102v-15h22v-20h22v24h-20v17h-21v15H122v-15h-21v-17H81z"/>
+                      <g class="wink"><path d="M96 98h14V82h15V66h16v16h15v16h14v16h-23v-15h-14V86h-8v13h-9v15H96z"/></g>
+                    </g>
+                  </g>
+                  <rect x="-7" y="-4" width="366" height="273" rx="32" fill="url(#scan)"/>
+                  <rect class="sweep" x="4" y="16" width="344" height="6" rx="4" fill="#ffbd6a" opacity=".055"/>
+                </g>
+              </svg>
+            </span>
+          </button>
+            <span class="sticky-note" aria-hidden="true">Click me!
+              <svg viewBox="0 0 110 76" fill="none"><path d="M3 10C12 45 53 48 57 26C61 3 30 6 32 31C35 56 64 66 98 54 M84 46Q91 51 101 53Q94 60 90 69" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/></svg>
+            </span>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section wrap" aria-labelledby="work">
+      <div class="section-head">
+        <h2 id="work">Selected projects<span>.</span></h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-controls="works" aria-pressed="true">All <span>6</span></button>
+        <button type="button" data-filter="backend" aria-controls="works" aria-pressed="false">Backend</button>
+        <button type="button" data-filter="full" aria-controls="works" aria-pressed="false">Full stack</button>
+        <button type="button" data-filter="data" aria-controls="works" aria-pressed="false">Data &amp; AI</button>
+        <button type="button" data-filter="cpp" aria-controls="works" aria-pressed="false">C++</button>
+      </div>
+        <div class="display-mode" role="group" aria-label="Project layout">
+          <button aria-label="Grid view" title="Grid view" aria-pressed="true" data-view="grid"><svg class="icon"><use href="#grid"/></svg></button>
+          <button aria-label="List view" title="List view" aria-pressed="false" data-view="list"><svg class="icon"><use href="#list"/></svg></button>
+        </div>
+
+      </div>
+      <span class="visually-hidden" role="status" id="matches"></span>
+      <div class="cards" id="works">
+        <article class="project" data-groups="backend cpp">
+          <div class="art cache"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>82%</b>Simulated hit rate</span><img src="assets/cache.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>SmartCache Engine</h3>
+            <p>A C++ cache with a dashboard for comparing latency across three eviction policies.</p>
+            <ul class="tags"><li>C++</li><li>Node.js</li><li>TCP</li><li>React</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="cache" aria-label="View SmartCache Engine details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/dynamic-cache-simulator" target="_blank" rel="noopener" aria-label="SmartCache Engine on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-groups="backend">
+          <div class="art rate"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>3</b>Limit strategies</span><img src="assets/rate.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>RateGuard</h3>
+            <p>An API rate limiter that compares three traffic control strategies and tracks blocked requests per user.</p>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>JWT</li><li>React</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="rate" aria-label="View RateGuard details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/api-rate-limiter-analytics" target="_blank" rel="noopener" aria-label="RateGuard on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-groups="full">
+          <div class="art chat"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>16</b>REST APIs</span><img src="assets/chat.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>SyncUp</h3>
+            <p>A real-time chat app where teams can organize workspaces, join channels, and send direct messages.</p>
+            <ul class="tags"><li>Socket.IO</li><li>Redux</li><li>React</li><li>MongoDB</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="chat" aria-label="View SyncUp details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/SyncUpChat" target="_blank" rel="noopener" aria-label="SyncUp on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-groups="backend">
+          <div class="art stock"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>SQL</b>Row locking</span><img loading="lazy" src="assets/stock.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>Inventory &amp; Orders API</h3>
+            <p>An order API that locks inventory during checkout so two customers can’t buy the same last item.</p>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="stock" aria-label="View Inventory &amp; Orders API details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/E-Commerce-Inventory-Order-Management-System" target="_blank" rel="noopener" aria-label="Inventory &amp; Orders API on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-groups="data">
+          <div class="art etl"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>CSV</b>To MySQL</span><img loading="lazy" src="assets/etl.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>Shipment ETL Pipeline</h3>
+            <p>A data pipeline that cleans warehouse exports, flags invalid shipments, and tracks delivery delays.</p>
+            <ul class="tags"><li>Python</li><li>pandas</li><li>MySQL</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="etl" aria-label="View Shipment ETL Pipeline details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/logistics-shipment-etl" target="_blank" rel="noopener" aria-label="Shipment ETL Pipeline on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-groups="full data">
+          <div class="art ai"><span class="halo" aria-hidden="true"></span><span class="measure" aria-hidden="true"><b>AI</b>Gemini</span><img loading="lazy" src="assets/ai.webp" alt="" width="684" height="684"></div>
+          <div class="card-copy">
+            <h3>Promptly AI</h3>
+            <p>A chat app that sends prompts to Gemini and saves each user’s questions and answers together.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>Gemini</li><li>MongoDB</li></ul>
+            <div class="card-actions">
+              <button class="detail" data-id="ai" aria-label="View Promptly AI details and demo" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Explore demo</button>
+              <a href="https://github.com/JayMaheshwari1204/Promptly-AI" target="_blank" rel="noopener" aria-label="Promptly AI on GitHub"><svg class="icon"><use href="#github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="section" aria-labelledby="tech">
+      <div class="wrap stack-grid">
+        <div class="skill-intro">
+          <h2 id="tech">My toolkit<span>.</span></h2>
+          <p class="note">Explore the tools behind each project and try a demo of how they work together.</p>
+          <div class="stack-art" aria-hidden="true">
+            <img class="layer hardware" src="assets/base.webp" width="1176" height="1176" loading="lazy" alt="">
+            <img class="layer processor" src="assets/core.webp" width="1176" height="1176" loading="lazy" alt="">
+            <img class="layer cover" src="assets/top.webp" width="1176" height="1176" loading="lazy" alt="">
+          </div>
+        </div>
+        <div class="toolkit">
+          <details data-layer="processor" name="toolbox" open>
+            <summary><svg class="icon"><use href="#code"/></svg>Languages<svg class="icon"><use href="#plus"/></svg></summary>
+            <div class="skill-content"><p class="names">C++, JavaScript, SQL, Python</p><p>I wrote the cache engine in C++ and connected it to a JavaScript server over TCP.</p>
+            <button data-open="cache" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>SmartCache demo</button></div>
+          </details>
+          <details data-layer="processor" name="toolbox">
+            <summary><svg class="icon"><use href="#server"/></svg>Backend<svg class="icon"><use href="#plus"/></svg></summary>
+            <div class="skill-content"><p class="names">Node.js, Express, REST APIs, Socket.IO, JWT</p><p>In RateGuard, the middleware checks each user’s quota before the request reaches the route.</p>
+            <button data-open="rate" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>RateGuard demo</button></div>
+          </details>
+          <details data-layer="cover" name="toolbox">
+            <summary><svg class="icon"><use href="#browser"/></svg>Frontend<svg class="icon"><use href="#plus"/></svg></summary>
+            <div class="skill-content"><p class="names">React, Redux, HTML, CSS, Tailwind CSS</p><p>I used Redux in SyncUp so switching channels brings up the right messages.</p>
+            <button data-open="chat" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>SyncUp demo</button></div>
+          </details>
+          <details data-layer="hardware" name="toolbox">
+            <summary><svg class="icon"><use href="#db"/></svg>Databases<svg class="icon"><use href="#plus"/></svg></summary>
+            <div class="skill-content"><p class="names">MySQL, MongoDB</p><p>I used MySQL row locks to keep two checkouts from claiming the same stock.</p>
+            <button data-open="stock" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Inventory demo</button></div>
+          </details>
+          <details data-layer="hardware" name="toolbox">
+            <summary><svg class="icon"><use href="#tools"/></svg>Tools & libraries<svg class="icon"><use href="#plus"/></svg></summary>
+            <div class="skill-content"><p class="names">Git, GitHub, VS Code, Postman, pandas</p><p>I used pandas to normalize dates, remove duplicate shipments, and flag invalid entries before loading the data into MySQL.</p>
+            <button data-open="etl" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg>Shipment ETL demo</button></div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section wrap" aria-labelledby="background">
+      <div class="split">
+        <div class="bio">
+          <h2 id="background">About me<span>.</span></h2>
+          <p class="note">I’m Jay, a final-year Electrical Engineering student at MANIT Bhopal, graduating in 2027.</p>
+          <p class="note">I like working on questions I can test. Which key should a full cache evict? How many requests should an API accept in a burst? I build small systems and dashboards to see how different answers play out.</p>
+          <a class="text-link" href="Jay-Maheshwari-Resume.pdf" download="Jay-Maheshwari-Resume.pdf"><svg class="icon"><use href="#paper"/></svg>Download resume</a>
+        </div>
+        <div class="education">
+          <h3>Education</h3>
+          <div class="degree"><div class="meta">2023 – 2027 <span>Expected</span></div><h4>Maulana Azad National Institute of Technology, Bhopal</h4><p>B.Tech in Electrical Engineering <span>·</span> 8.14 CGPA</p></div>
+          <div class="degree"><div class="meta">2022</div><h4>Kendriya Vidyalaya No. 2 CPE, Itarsi</h4><p>Class XII, CBSE <span>·</span> 92.4%</p></div>
+          <p class="coursework"><strong>Core coursework</strong> <br>Data structures, algorithms, database management systems, object-oriented programming, and operating systems.</p>
+        </div>
+      </div>
+      <div class="proof">
+        <h3>Problem solving &amp; achievements</h3>
+        <dl class="metrics">
+          <div><dt>DSA problems solved</dt><dd>900<span>+</span></dd></div>
+          <div><dt>Peak LeetCode rating</dt><dd>1663</dd></div>
+          <div><dt>Peak CodeChef rating</dt><dd>1443</dd></div>
+          <div><dt>SQL problems solved</dt><dd>80<span>+</span></dd></div>
+        </dl>
+        <p>I earned HackerRank certifications in SQL and problem solving. My JEE Main percentile was 98.2, and I ranked 6th in Madhya Pradesh in UCMAS Abacus.</p>
+        <div class="coding">
+          <a href="https://leetcode.com/u/jay_maheshwari_04/" target="_blank" rel="noopener">LeetCode</a>
+          <a href="https://www.geeksforgeeks.org/profile/jaym129ety" target="_blank" rel="noopener">GeeksforGeeks</a>
+          <a href="https://share.google/km1nQEcLzLijVG5IH" target="_blank" rel="noopener">CodeChef</a>
+          <a href="https://www.hackerrank.com/certificates/a16f9d0fb7f2" target="_blank" rel="noopener">HackerRank certificate</a>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section" aria-labelledby="connect">
+      <div class="wrap">
+        <p class="status">Open to work</p>
+        <h2 id="connect">Let’s talk<span>.</span></h2>
+        <p class="note">I’m looking for software engineering roles in backend and full-stack development.</p>
+        <div class="email">
+          <a href="mailto:jaymaheshwari1204@gmail.com">jaymaheshwari1204@gmail.com</a>
+          <button id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="icon"><use href="#copy"/></svg></button>
+          <span id="feedback" role="status"></span>
+        </div>
+        <div class="contact-links">
+          <a class="text-link" href="https://www.linkedin.com/in/jay-maheshwari-225209317/" target="_blank" rel="noopener"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
+          <a class="text-link" href="https://github.com/JayMaheshwari1204" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="#home" aria-label="Back to top"><img src="assets/mark.svg" alt="" width="28" height="28"></a><p>© 2026 Jay Maheshwari</p><button class="shortcut" data-console><svg class="icon"><use href="#terminal"/></svg>Open terminal <kbd>/</kbd></button><p class="localtime"><svg class="icon"><use href="#location"/></svg>Bhopal, IN <time></time></p></div></footer>
+  <dialog id="console" aria-labelledby="console-heading">
+    <div class="console-bar"><svg class="icon"><use href="#terminal"/></svg><h2 id="console-heading">Jay’s terminal</h2><button class="close" aria-label="Close terminal"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="console-content">
+      <div class="history" role="log" aria-label="Terminal output" aria-live="polite"></div>
+      <form id="command-line" autocomplete="off"><label for="entry">jay@portfolio <span>~</span> $</label><input type="text" id="entry" spellcheck="false" maxlength="90" placeholder="Type help" aria-label="Portfolio command" autocapitalize="off" autocorrect="off"><button>Run</button></form>
+    </div>
+    <div class="commands" aria-label="Command shortcuts"></div>
+  </dialog>
+  <dialog aria-labelledby="project-name" id="project-modal">
+    <div class="modal-header"><span class="detail-art"><img width="54" height="54" alt=""></span><h2 id="project-name"></h2><button aria-label="Close project details" class="close" autofocus><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="modal-copy"></div>
+  </dialog>
+</body>
+</html>
